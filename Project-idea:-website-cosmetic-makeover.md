@@ -4,6 +4,10 @@ We would like to make organization / personal websites slick and beautiful to at
 We will show how to use `CSS` in `HTML` web templates to build a website with a consistent layout.
 
 ## Resources:
+### Frameworks
+* [Pelican](http://docs.getpelican.com/en/3.6.3/) for putting together different pages as part of a site.
+
+### Styling
 * [CSS basics](http://www.w3schools.com/css/default.asp)
 * [Bootstrap themes and grid placement of elements](http://v4-alpha.getbootstrap.com/layout/grid/)
 * [Picking colors for fonts etc.](http://www.w3schools.com/colors/colors_picker.asp)
