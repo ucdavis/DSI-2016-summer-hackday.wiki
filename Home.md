@@ -1,8 +1,12 @@
 Welcome to the DSI-2016-summer-hackday wiki!
 
 # Welcome to the DSI-2016-summer-hackday wiki!
-
 Come and join us at the Data Science Initiative Space in the Shields Library to complete some very short projects.
+
+* [Schedule](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#schedule)
+* [Project list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#project-list)
+ 
+
 We are people with various  data analysis and programming skill levels.
 And we welcome short projects such as:
 
