@@ -1,6 +1,6 @@
-Welcome to the DSI-2016-summer-hackday wiki!
 
 # Welcome to the DSI-2016-summer-hackday wiki!
+### Date: 09/09/2016 Friday 
 Come and join us at the Data Science Initiative Space in the Shields Library to complete some very short projects.
 
 * [Schedule](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#schedule)
