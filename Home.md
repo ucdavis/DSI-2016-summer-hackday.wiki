@@ -13,6 +13,7 @@ And we welcome short projects such as:
 
 
 # Schedule
+A full day participation is not needed but we hope you will be around for our introduction and the wrap-up.
 | time | activity |
 | ---- | ---------| 
 |9:30 am | project pitch: we will go around the room, introduce ourselves and the goals of the projects that we suggest |
