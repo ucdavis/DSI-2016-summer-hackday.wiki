@@ -3,7 +3,11 @@
 We would like to make organization / personal websites slick and beautiful to attract more people.
 We will show how to use `CSS` in `HTML` web templates to build a website with a consistent layout.
 
-[CSS basics](http://www.w3schools.com/css/default.asp)
-[Picking colors for fonts etc.](http://www.w3schools.com/colors/colors_picker.asp)
-[Fonts](https://fonts.google.com/)
+## Resources:
+* [CSS basics](http://www.w3schools.com/css/default.asp)
+* [Picking colors for fonts etc.](http://www.w3schools.com/colors/colors_picker.asp)
+* [Fonts](https://fonts.google.com/)
 
+## Help needed: 
+* `CSS` and `HTML` gurus
+* feedback of website layout 
