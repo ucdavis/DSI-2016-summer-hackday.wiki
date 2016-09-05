@@ -5,19 +5,25 @@ Come and join us at the Data Science Initiative Space in the Shields Library to 
 
 * [Schedule](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#schedule)
 * [Project list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#project-list)
- 
+* [Participant list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#organizer--participants-bio)
 
-We are people with various data analysis and programming skill levels.
-And we welcome short projects such as:
+----
+
+We are people with various data analysis and programming skill levels
+so we can help each other out.
+We are gathering to work on short projects such as:
 
 * data exploration and visualization 
 * making and hosting interactive plots with `D3.js`
 * simple data analysis / tutorial about certain data analysis method
 * packaging `R` code 
+* building a web portfolio for the job search as data scientists 
 * any other short tasks that you have for your research projects
+etc.
 
 # Schedule
 A full day participation is not needed but we hope you will be around for our introduction and the wrap-up.
+We will get some coffee and snacks for the day.
 
 | time | activity |
 | ---- | ---------| 
