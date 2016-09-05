@@ -36,6 +36,5 @@ A full day participation is not needed but we hope you will be around for our in
 | Data analysis skills, regression | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng | Y | Y |   | 
 | | Your project idea | | | |
 
-# One liner introduction of organizer & participants
-
-* [Karen Ng](karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data. 
+# Organizer / participants bio
+* [Karen Ng](karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data.
