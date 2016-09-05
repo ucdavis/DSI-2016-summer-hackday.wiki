@@ -33,7 +33,7 @@ A full day participation is not needed but we hope you will be around for our in
 | (Level of) Skills needed | Project idea | Participant info| Help wanted? | Participant welcomed? | Details | 
 |--------------:|:-----------------:|:--------------------------:|:---------:|:--------------------| --------| 
 | Intermediate `Html`, `CSS`, `Javascript`, a scripting language, Unix shell |  __Cosmetic enhancement of a Data Science website__ : we want to make the DSI website beautiful and slick. All the skills apply for making a personal project web portfolio.| @[karenyyng](karenyyng.github.io) & feedback from @duncantl | Y | Y | [link](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-website-cosmetic-makeover)   |
-| Data analysis skills, regression | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng | Y | Y |   | 
+| Data analysis skills, Javascript, `D3.js` | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng | Y | Y |   | 
 | | Your project idea | | | |
 
 # Organizer / participants bio
