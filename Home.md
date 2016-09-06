@@ -38,6 +38,9 @@ We will get some coffee and snacks for the day.
 |4:30 - 5:00 pm | We will go around the room again to share our results in one or two slides / plots / actual showing the product| 
 
 # Project list
+Edit the following table to give brief description of your project. 
+The syntax that we use can be found at this [link](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
 | (Level of) Skills needed | Project idea | Participant info| Help wanted? | Participant welcomed? | Details | 
 |--------------:|:-----------------:|:--------------------------:|:---------:|:--------------------| --------| 
 | Intermediate `Html`, `CSS`, `Javascript`, a scripting language, Unix shell |  __Cosmetic enhancement of a Data Science website__ : we want to make the DSI website beautiful and slick. All the skills apply for making a personal project web portfolio.| @[karenyyng](karenyyng.github.io) & feedback from @duncantl | Y | Y | [link](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-website-cosmetic-makeover)   |
