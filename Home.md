@@ -1,11 +1,13 @@
 
 # Welcome to the DSI-2016-summer-hackday wiki!
 ### Date: 09/09/2016 Friday 
+### Venue: Data Science Initiative Space, Shields Library UCD.
 Come and join us at the Data Science Initiative Space in the Shields Library to complete some very short projects.
 
 * [Schedule](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#schedule)
 * [Project list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#project-list)
 * [Participant list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#organizer--participants-bio)
+* [Directions to venue]
 
 ----
 
@@ -44,3 +46,12 @@ We will get some coffee and snacks for the day.
 
 # Organizer / participants bio
 * [Karen Ng](karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data.
+
+# Direction to DSI space 
+We are inside the Shields library 
+* Walk in the main entrance of the library, go up the first set of stairs.
+* Go up the second set of stairs on the right side
+* Go through the double doors at the top of the stairs and turn left.
+* Walk all the way to the end of the corridor.
+* Walk towards the rightmost door labeled `C` in the following floor map, you are there.
+![](https://karenyyng.github.io/something_nice/images/map-shields-3.png)
