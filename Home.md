@@ -52,6 +52,8 @@ If you want you can also create a new page for your project, just click on `New 
 # Organizer / participants bio
 * [Karen Ng](karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data.
 * [Matt Espe](mespe@ucdavis.edu) - PhD student in Horticulture and Agronomy. I analyze the drivers of grain yield variability in CA/US rice production systems. I am hoping to finish my PhD in the coming months.
+* [Adam Getchell](https://about.me/adamgetchell)
+* [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
 
 # Direction to DSI space 
 We are inside the Shields library 
