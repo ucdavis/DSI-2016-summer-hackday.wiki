@@ -38,8 +38,9 @@ We will get some coffee and snacks for the day.
 |4:30 - 5:00 pm | We will go around the room again to share our results in one or two slides / plots / actual showing the product| 
 
 # Project list
-Edit the following table to give brief description of your project. 
-The syntax that we use can be found at this [link](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+Edit the following table to give a brief description of your project. 
+The syntax that we use for editing this page can be found at this [link](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+If you want you can also create a new page for your project, just click on `New Page` on the upper right hand corner.
 
 | (Level of) Skills needed | Project idea | Participant info| Help wanted? | Participant welcomed? | Details | 
 |--------------:|:-----------------:|:--------------------------:|:---------:|:--------------------| --------| 
