@@ -49,6 +49,7 @@ The syntax that we use can be found at this [link](https://github.com/adam-p/mar
 
 # Organizer / participants bio
 * [Karen Ng](karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data.
+* [Matt Espe](mespe@ucdavis.edu) - PhD student in Horticulture and Agronomy. I analyze the drivers of grain yield variability in CA/US rice production systems. I am hoping to finish my PhD in the coming months.
 
 # Direction to DSI space 
 We are inside the Shields library 
