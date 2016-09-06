@@ -54,6 +54,7 @@ If you want you can also create a new page for your project, just click on `New 
 * [Matt Espe](mespe@ucdavis.edu) - PhD student in Horticulture and Agronomy. I analyze the drivers of grain yield variability in CA/US rice production systems. I am hoping to finish my PhD in the coming months.
 * [Adam Getchell](https://about.me/adamgetchell)
 * [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
+* [Nistara Randhawa](http://nistara.net/) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
 
 # Direction to DSI space 
 We are inside the Shields library 
