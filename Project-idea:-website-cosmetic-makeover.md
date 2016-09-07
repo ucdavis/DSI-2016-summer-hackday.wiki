@@ -7,6 +7,9 @@ We will show how to use `CSS` in `HTML` web templates to build a website with a 
 ### Frameworks
 * [Pelican](http://docs.getpelican.com/en/3.6.3/) for putting together different pages as part of a site.
 
+### Example site:
+[Demo DSI site](https://karenyyng.github.io/something_nice/)
+
 ### Styling
 * [CSS basics](http://www.w3schools.com/css/default.asp)
 * [Bootstrap themes and grid placement of elements](http://v4-alpha.getbootstrap.com/layout/grid/)
@@ -14,5 +17,7 @@ We will show how to use `CSS` in `HTML` web templates to build a website with a 
 * [Fonts](https://fonts.google.com/)
 
 ## Help needed: 
-* `CSS` and `HTML` gurus
-* feedback of website layout 
+- [ ] `CSS` and `HTML` gurus
+- [ ] feedback of website layout 
+- [ ] pictures of DSI people taken 
+etc.
