@@ -55,6 +55,7 @@ If you want you can also create a new page for your project, just click on `New 
 * [Adam Getchell](https://about.me/adamgetchell)
 * [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
 * [Nistara Randhawa](http://nistara.net/) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
+* [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
 
 # Direction to DSI space 
 We are inside the Shields library 
