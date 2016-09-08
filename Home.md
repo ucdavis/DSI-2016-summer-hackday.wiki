@@ -7,6 +7,7 @@ Come and join us at the Data Science Initiative Space in the Shields Library to 
 * [Schedule](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#schedule)
 * [Project list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#project-list)
 * [Participant list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#organizer--participants-bio)
+* [
 * [Directions to venue](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#direction-to-dsi-space)
 
 ----
@@ -56,8 +57,17 @@ If you want you can also create a new page for your project, just click on `New 
 * [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
 * [Nistara Randhawa](http://nistara.net/) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
 * [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
-* [Elise Hellwig](echellwig@ucdavis.edu) - PhD student in Ecology. I investigate effects of temperature changes (a la climate change) on tree crop phenology in California's Central Valley. 
+* [Elise Hellwig](mailto:echellwig@ucdavis.edu) - PhD student in Ecology. I investigate effects of temperature changes (a la climate change) on tree crop phenology in California's Central Valley. 
 * [Joseph Lei](https://github.com/josephlei) - Open Data & Data Science Lead with CA Dept of Tech, Statewide Office of Digital Innovation. Working to bring open source technologies, data science and associated talent acquisition to the CA State workforce for public good!
+
+# Breakout sessions 
+Breakout session are short, informal lectures given by participants / project leads. 
+They are used to bring new participants up to speed on the background of the language / software tools that they need for a project.
+
+## Scraping from PDF / word files
+* Peer-reviewed journal articles in PDF formats contain bleeding edge information from academia. Duncan can talk about extracting content from PDF generally, most notably tables,
+and adapting [pdftohtml](https://github.com/dsidavis/pdftohtml) or his new [Rrawpoppler](https://github.com/dsidavis/Rrawpoppler) package.
+
 
 # Direction to DSI space 
 We are inside the Shields library 
