@@ -68,6 +68,10 @@ They are used to bring new participants up to speed on the background of the lan
 * Peer-reviewed journal articles in PDF formats contain bleeding edge information from academia. Duncan can talk about extracting content from PDF generally, most notably tables,
 and adapting [pdftohtml](https://github.com/dsidavis/pdftohtml) or his new [Rrawpoppler](https://github.com/dsidavis/Rrawpoppler) package.
 
+## Elements of building a personal web portfolio / org. web 
+* self-propaganda is essential in capturing attention for job opportunities / participations for an organization.
+Karen Ng will give an overview of how build and customize websites using popular web frameworks, such as [`Pelican`](docs.getpelican.com/en/3.6.3/) (Python-based) and [`Jekyll`](https://scotch.io/tutorials/getting-started-with-jekyll-plus-a-free-bootstrap-3-starter-theme) (Ruby-based).
+
 
 # Direction to DSI space 
 We are inside the Shields library 
