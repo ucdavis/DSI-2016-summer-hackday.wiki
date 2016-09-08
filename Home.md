@@ -45,7 +45,7 @@ If you want you can also create a new page for your project, just click on `New 
 | (Level of) Skills needed | Project idea | Participant info| Help wanted? | Participant welcomed? | Details | 
 |--------------:|:-----------------:|:--------------------------:|:---------:|:--------------------| --------| 
 | Intermediate `Html`, `CSS`, `Javascript`, a scripting language, Unix shell |  __Cosmetic enhancement of a Data Science website__ : we want to make the DSI website beautiful and slick. All the skills apply for making a personal project web portfolio.| @[karenyyng](karenyyng.github.io) & feedback from @duncantl | Y | Y | [link](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-website-cosmetic-makeover)   |
-| Data analysis skills, Javascript, `D3.js` | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng | Y | Y |   | 
+| Data analysis skills, Javascript, `D3.js` | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng [@josephlei](josephlei.com) | Y | Y |   | 
 | Intermediate to advanced `R` | Write an R package of miscellaneous useful functions | @[Myfanwy](www.voovarb.com) | Y | Y | [link to details](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-Create-an-R-Package-of-miscellaneous-useful-functions) | 
 | | Your project idea | | | |
 
@@ -57,7 +57,7 @@ If you want you can also create a new page for your project, just click on `New 
 * [Nistara Randhawa](http://nistara.net/) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
 * [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
 * [Elise Hellwig](echellwig@ucdavis.edu) - PhD student in Ecology. I investigate effects of temperature changes (a la climate change) on tree crop phenology in California's Central Valley. 
-
+* [Joseph Lei](https://github.com/josephlei) - Open Data & Data Science Lead with CA Dept of Tech, Statewide Office of Digital Innovation. Working to bring open source technologies, data science and associated talent acquisition to the CA State workforce for public good!
 
 # Direction to DSI space 
 We are inside the Shields library 
