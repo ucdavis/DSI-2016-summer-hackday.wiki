@@ -7,7 +7,7 @@ Come and join us at the Data Science Initiative Space in the Shields Library to 
 * [Schedule](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#schedule)
 * [Project list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#project-list)
 * [Participant list](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#organizer--participants-bio)
-* [Breakout sessions](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#breakout-sessions)
+* [Breakout / tutorial sessions](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#breakout-sessions)
 * [Directions to venue](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki#direction-to-dsi-space)
 
 ----
