@@ -10,6 +10,8 @@ We will show how to use `CSS` in `HTML` web templates to build a website with a 
 
 ### Example site:
 [Demo DSI site](https://karenyyng.github.io/something_nice/)
+[Pelican GitHub](https://github.com/karenyyng/DSI_pelican_config)
+[site repo](https://github.com/karenyyng/something_nice/tree/gh-pages)
 
 ### Styling
 * [CSS basics](http://www.w3schools.com/css/default.asp)
