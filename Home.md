@@ -54,7 +54,7 @@ If you want you can also create a new page for your project, just click on `New 
 # Organizer / participants bio
 * [Karen Ng](http://karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data.
 * [Matt Espe](mailto:mespe@ucdavis.edu) - PhD student in Horticulture and Agronomy. I analyze the drivers of grain yield variability in CA/US rice production systems. I am hoping to finish my PhD in the coming months.
-* [Adam Getchell](https://keybase.io/adamgetchell) - PhD student in Physics. I study quantum gravity using computer generated models of spacetime. I will soon have a lot of data to analyze from simulations.
+* [Adam Getchell](https://keybase.io/adamgetchell) - PhD student in Physics. I study quantum gravity using [computer generated models of spacetime](https://github.com/acgetchell/CDT-plusplus). I will soon have a lot of data to analyze from simulations.
 * [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
 * [Nistara Randhawa](https://github.com/nistara) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
 * [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
