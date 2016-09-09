@@ -29,6 +29,7 @@ Examples of miscellaneous useful functions
 ## Resources:
 ### Functional Programming in R
 * [Advanced R](http://adv-r.had.co.nz/Functional-programming.html) Hadley Wickham's Functional Programming chapter from his Advanced R book.
+* Hilary Parker's post on [writing an R package from scratch](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
 
 ## Help needed: 
 * Organization to make this package actually cohesive and not just a total mishmash.  Ideas: naming schemes for related functions, etc.
