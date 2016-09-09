@@ -61,7 +61,7 @@ If you want you can also create a new page for your project, just click on `New 
 * [Elise Hellwig](mailto:echellwig@ucdavis.edu) - PhD student in Ecology. I investigate effects of temperature changes (a la climate change) on tree crop phenology in California's Central Valley. 
 * [Joseph Lei](https://github.com/josephlei) - Open Data & Data Science Lead with CA Dept of Tech, Statewide Office of Digital Innovation. Working to bring open source technologies, data science and associated talent acquisition to the CA State workforce for public good!
 * [Nick Ulle](https://github.com/nick-ulle) - PhD student in statistics. I'm working with Duncan to build a compiler for R, similar to [Numba](http://numba.pydata.org/) for Python. My skillset is skewed toward programming and data visualization rather than modeling and machine learning.
-* [Danielle Hagood](mailto:dhagood@ucdavis.edu) - PhD student in Education. I measure noncognitive processes in learning using the data traces learners produce.
+* [Danielle Hagood](mailto:dhagood@ucdavis.edu) - PhD student in Education. I find and measure noncognitive processes using the data traces learners create.
 
 # Breakout sessions 
 Breakout session are short, informal lectures given by participants / project leads. 
