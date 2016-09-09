@@ -55,7 +55,7 @@ If you want you can also create a new page for your project, just click on `New 
 * [Matt Espe](mailto:mespe@ucdavis.edu) - PhD student in Horticulture and Agronomy. I analyze the drivers of grain yield variability in CA/US rice production systems. I am hoping to finish my PhD in the coming months.
 * [Adam Getchell](https://about.me/adamgetchell)
 * [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
-* [Nistara Randhawa](http://nistara.net/) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
+* [Nistara Randhawa](https://github.com/nistara) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
 * [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
 * [Elise Hellwig](mailto:echellwig@ucdavis.edu) - PhD student in Ecology. I investigate effects of temperature changes (a la climate change) on tree crop phenology in California's Central Valley. 
 * [Joseph Lei](https://github.com/josephlei) - Open Data & Data Science Lead with CA Dept of Tech, Statewide Office of Digital Innovation. Working to bring open source technologies, data science and associated talent acquisition to the CA State workforce for public good!
