@@ -9,9 +9,14 @@ We will show how to use `CSS` in `HTML` web templates to build a website with a 
 * [programming html templates using Jinja2](http://jinja.pocoo.org/docs/dev/)
 
 ### Example site:
-[Demo DSI site](https://karenyyng.github.io/something_nice/)
-[Pelican GitHub](https://github.com/karenyyng/DSI_pelican_config)
-[site repo](https://github.com/karenyyng/something_nice/tree/gh-pages)
+* [Demo DSI site](https://karenyyng.github.io/something_nice/)
+* [Pelican GitHub](https://github.com/karenyyng/DSI_pelican_config)
+* [site repo](https://github.com/karenyyng/something_nice/tree/gh-pages)
+
+## GITHUB ID
+* 
+
+
 
 ### Styling
 * [CSS basics](http://www.w3schools.com/css/default.asp)
