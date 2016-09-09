@@ -48,13 +48,13 @@ If you want you can also create a new page for your project, just click on `New 
 | Intermediate `Html`, `CSS`, `Javascript`, a scripting language, Unix shell |  __Cosmetic enhancement of a Data Science website__ : we want to make the DSI website beautiful and slick. All the skills apply for making a personal project web portfolio.| @[karenyyng](karenyyng.github.io) & feedback from @duncantl | Y | Y | [link](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-website-cosmetic-makeover)   |
 | Data analysis skills, Javascript, `D3.js` | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng [@josephlei](josephlei.com) | Y | Y |   | 
 | Intermediate to advanced `R` | Write an R package of miscellaneous useful functions | @[Myfanwy](www.voovarb.com) | Y | Y | [link to details](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-Create-an-R-Package-of-miscellaneous-useful-functions) |
-| Python, Gmail API | Automate extraction of references in google scholar alert emails to a database. | @dhagood| Y | Y |
+| Python, Gmail API | Automate extraction of references from google scholar alerts to database. | @dhagood| Y | Y |
 | | Your project idea | | | |
 
 # Organizer / participants bio
 * [Karen Ng](http://karenyyng.github.io) - I just graduated from the Physics department. I analyze astronomical data for my PhD thesis. I am leaving Davis soon to take a job as a data scientist for analyzing fitness tracking data.
 * [Matt Espe](mailto:mespe@ucdavis.edu) - PhD student in Horticulture and Agronomy. I analyze the drivers of grain yield variability in CA/US rice production systems. I am hoping to finish my PhD in the coming months.
-* [Adam Getchell](https://keybase.io/adamgetchell) - PhD student in Physics. I study quantum gravity using [computer generated models of spacetime](https://github.com/acgetchell/CDT-plusplus). I will soon have a lot of data to analyze from simulations.
+* [Adam Getchell](https://keybase.io/adamgetchell) - PhD student in Physics. I study quantum gravity using [computer generated models of spacetime](https://github.com/acgetchell/CDT-plusplus). I will soon have a lot of data to analyze from these simulations.
 * [Myfanwy Johnston](http://biotelemetry.ucdavis.edu/pages/bio_Johnston.asp)
 * [Nistara Randhawa](https://github.com/nistara) - PhD student in Epidemiology, working with the One Health Institute/Wildlife Health Center at the Veterinary school.
 * [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
