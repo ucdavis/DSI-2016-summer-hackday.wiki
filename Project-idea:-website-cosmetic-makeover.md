@@ -13,6 +13,7 @@ We will show how to use `CSS` in `HTML` web templates to build a website with a 
 ### Styling
 * [CSS basics](http://www.w3schools.com/css/default.asp)
 * [Bootstrap themes and grid placement of elements](http://v4-alpha.getbootstrap.com/layout/grid/)
+* [programming html templates using Jinja2](http://jinja.pocoo.org/docs/dev/)
 * [Picking colors for fonts etc.](http://www.w3schools.com/colors/colors_picker.asp)
 * [Fonts](https://fonts.google.com/)
 
