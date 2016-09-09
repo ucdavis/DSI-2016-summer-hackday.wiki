@@ -48,7 +48,7 @@ If you want you can also create a new page for your project, just click on `New 
 | Intermediate `Html`, `CSS`, `Javascript`, a scripting language, Unix shell |  __Cosmetic enhancement of a Data Science website__ : we want to make the DSI website beautiful and slick. All the skills apply for making a personal project web portfolio.| @[karenyyng](karenyyng.github.io) & feedback from @duncantl | Y | Y | [link](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-website-cosmetic-makeover)   |
 | Data analysis skills, Javascript, `D3.js` | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng [@josephlei](josephlei.com) | Y | Y |   | 
 | Intermediate to advanced `R` | Write an R package of miscellaneous useful functions | @[Myfanwy](www.voovarb.com) | Y | Y | [link to details](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-Create-an-R-Package-of-miscellaneous-useful-functions) |
-| Python, Gmail API | Automate extraction of references from google scholar alerts to database. | @dhagood| Y | Y |
+| Python, Gmail API | Automate extraction of references in google scholar alert emails to a database. | @dhagood| Y | Y |
 | | Your project idea | | | |
 
 # Organizer / participants bio
