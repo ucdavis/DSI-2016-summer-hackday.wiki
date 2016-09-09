@@ -49,6 +49,7 @@ If you want you can also create a new page for your project, just click on `New 
 | Data analysis skills, Javascript, `D3.js` | Build a `Kaggle` data exploration / visualization demo, e.g. [housing pricing regression](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) | @karenyyng [@josephlei](josephlei.com) | Y | Y |   | 
 | Intermediate to advanced `R` | Write an R package of miscellaneous useful functions | @[Myfanwy](www.voovarb.com) | Y | Y | [link to details](https://github.com/ucdavis/DSI-2016-summer-hackday/wiki/Project-idea:-Create-an-R-Package-of-miscellaneous-useful-functions) |
 | Python, Gmail API | Automate extraction of references from google scholar alerts to database. | @dhagood| Y | Y |
+|Leaflet timeline | Create an animation timeline with Leaflet and R | @[nistara](https://github.com/nistara)|Y |Y |
 | | Your project idea | | | |
 
 # Organizer / participants bio
