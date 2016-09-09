@@ -59,6 +59,7 @@ If you want you can also create a new page for your project, just click on `New 
 * [Abbie Popa](https://www.linkedin.com/in/abbiepopa) - PhD student in Neuroscience. For my PhD I work with teens who have anxiety. I analyze brain data, eye tracking, behavior, and physiology. Side projects include working with animal shelter data, novice text analysis, and plans to play around with the google maps API. 
 * [Elise Hellwig](mailto:echellwig@ucdavis.edu) - PhD student in Ecology. I investigate effects of temperature changes (a la climate change) on tree crop phenology in California's Central Valley. 
 * [Joseph Lei](https://github.com/josephlei) - Open Data & Data Science Lead with CA Dept of Tech, Statewide Office of Digital Innovation. Working to bring open source technologies, data science and associated talent acquisition to the CA State workforce for public good!
+* [Nick Ulle](https://github.com/nick-ulle) - PhD student in statistics. I'm working with Duncan to build a compiler for R, similar to [Numba](http://numba.pydata.org/) for Python. My skillset is skewed toward programming and data visualization rather than modeling and machine learning.
 
 # Breakout sessions 
 Breakout session are short, informal lectures given by participants / project leads. 
